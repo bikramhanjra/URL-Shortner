@@ -1,0 +1,19 @@
+{
+  "name": "url-shorter",
+  "version": "1.0.0",
+  "description": "It is an url shortner",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index"
+  },
+  "author": "Bikram Hanjra",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "nanoid": "^5.1.5",
+    "nodemon": "^3.1.10",
+    "short-id": "^0.1.0-1"
+  }
+}
